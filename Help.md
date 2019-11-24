@@ -1,0 +1,3 @@
+Use IRC (the Chat screen) to register favorites. Enter your user name, and a password if you registered your nickname with NICKSERV. In the chat, use commands **.fave** to set the current song as favorites, or **.unfave** to remove the current song from favorites. There are a lot of commands for Hanyuu-sama to deal with requests and favorites. They can be found on the Wiki: https://r-a-dio.fandom.com/wiki/Hanyuu-sama
+
+If you're not familiar with NICKSERV and nickname registration, more information about registering your user name (or nickname) can be found here: https://wiki.rizon.net/index.php?title=Register_your_nickname
