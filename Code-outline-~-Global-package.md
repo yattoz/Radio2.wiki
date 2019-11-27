@@ -1,6 +1,4 @@
-# Code outline
-
-I tried to split the code into several parts.
+I tried to split the code into several parts. Here is a description of files contained in the global package.
 
 ## Global package
 
