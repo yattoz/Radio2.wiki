@@ -18,4 +18,4 @@ When the timer is on, its countdown value appears on the Now Playing screen, in 
 
 In both files, Intents are defined in the class as class fields, so that they can be remembered and cancelled if the user cancels something (be it alarm or sleep).
 
-You can notice that in both files, functions have "**forced**" parameters (like `isForced: Boolean = false` or `forceDays: Set<Strings>? = null`). To know more about these, and why these "forced" parameters are here, have a look at the Parameters page.
+You can notice that in both files, functions have "**forced**" parameters (like `isForced: Boolean = false` or `forceDays: Set<Strings>? = null`). To know more about these, and why these "forced" parameters are here, [have a look at the Parameters page](https://github.com/yattoz/Radio2/wiki/Code-outline-~-preferences-package).
