@@ -1,0 +1,9 @@
+The ViewModel doesn't contain much, it only has the `seekbarChangeListener` and it stores the current screen ratio as an integer. 100 means the ratio is 1:1.
+
+The Fragment is very dense, but it's basically a long list of property listeners to trigger changes in the view. Most of them are self-explanatory. Some details are worth noting: 
+
+* In the beginning of `onCreateView`, there are `TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration`. They are used to scale the font of some fields according to how much place they have on screen. Unlike all other fields, these fields cannot have a `wrapContent`attribute in their XML description, they must be constrained to function properly.
+* There's a Clipboard listener near the end of `onCreateView` to help the user to get the title - artist, like in the original app.
+* The `root` view gets a LayoutListener called `splitLayoutListener`. This lambda is called whenever the layout changes. It measures the vertical and horizontal sizes and checks if the ratio has changed compared to previously. The comparison is done between integers (that's why 1:1 is coded as 100, and for example, 16:9 is coded as 177). If the layout changed, it calls `onOrientation`. 
+
+Now here's the magic trick. I didn't want to create different XMLs for different orientations. It felt like a waste. So what I did instead is split the layout between 2 blocks of ConstraintLayout, that are defined within a mother-ConstraintLayout. When the ratio indicates that the screen is vertical, blocks are displayed one above the other. If the screen is horizontal, blocks are displayed side-by-side. `onOrientation` "simply" re-defines the constraints between these blocks to change the way they are displayed.
